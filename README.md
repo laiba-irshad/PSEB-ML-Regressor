@@ -105,7 +105,7 @@ docker pull laibairshad/pseb-ml-regressor:latest
 
 ## Acknowledgement
 
-Special thanks to **Sagar Chhabriya** for providing the original project and guidance.
+Special thanks to @Sagar Chhabriya for providing the original project and guidance.
 
 This project was further configured, Dockerized, and uploaded to my GitHub portfolio as part of my learning journey.
 
